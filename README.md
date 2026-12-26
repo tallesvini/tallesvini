@@ -20,7 +20,7 @@
 <img src="https://img.shields.io/badge/LinkedIn-Talles%20Vinicius-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://tallesvini.github.io/talles-portfolio/">
+<a href="https://tallesvinicius.com.br">
 <img src="https://img.shields.io/badge/Portfolio-Visit-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -72,6 +72,19 @@ deployment and production support.
 
 I enjoy transforming complex business requirements into clean,
 well-structured and reliable software solutions.
+
+---
+
+# 📌 Featured Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| 🛡️ [**syntra-api-platform**](https://github.com/tallesvini/syntra-api-platform) | API management and governance platform (in progress) | .NET 9 · Modular Monolith · DDD · CQRS |
+| 🏦 [**bank-management-api**](https://github.com/tallesvini/bank-management-api) | Bank and boleto management API with late-interest calculation | .NET 6 · Clean Architecture · PostgreSQL |
+| 🎬 [**cineplus-graphql-api**](https://github.com/tallesvini/cineplus-graphql-api) | Movie catalog GraphQL API | .NET 6 · GraphQL · MySQL |
+| 🛒 [**ecommerce-api**](https://github.com/tallesvini/ecommerce-api) | E-commerce catalog REST API with JWT and role-based access | .NET 6 · Identity · MySQL |
+| 📂 [**ftp-data-extractor**](https://github.com/tallesvini/ftp-data-extractor) | Library that reads file metadata from FTP servers | .NET 6 |
+| 🚗 [**car-api-xunit**](https://github.com/tallesvini/car-api-xunit) | Unit testing lab with xUnit, NSubstitute and FluentAssertions | .NET 8 · xUnit |
 
 ---
 
@@ -164,7 +177,6 @@ well-structured and reliable software solutions.
 
 ---
 
-
 # 📈 Contribution Activity
 
 <div align="center">
@@ -225,7 +237,7 @@ src="https://github-readme-activity-graph.vercel.app/graph?username=tallesvini&h
 <img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://tallesvini.github.io/talles-portfolio/">
+<a href="https://tallesvinicius.com.br">
 <img src="https://img.shields.io/badge/Portfolio-View%20Projects-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
