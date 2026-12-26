@@ -1,24 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="Mais de 4 anos de experiência, mais de 25 processos automatizados, mais de 6 mil usuários no CRM">
-  <style>
-    .sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
-    .mono{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace}
-    .n{fill:#F4F6FB;font-size:42px;font-weight:700;letter-spacing:-1px}
-    .c{fill:#A9B4CC;font-size:17px}
-    .k{font-size:13px;letter-spacing:2.5px}
-  </style>
-  <rect x="0.75" y="0.75" width="382.5" height="148.5" rx="16" fill="#0E1730" stroke="#24304F" stroke-width="1.5"/>
-  <rect x="408.75" y="0.75" width="382.5" height="148.5" rx="16" fill="#0E1730" stroke="#24304F" stroke-width="1.5"/>
-  <rect x="816.75" y="0.75" width="382.5" height="148.5" rx="16" fill="#0E1730" stroke="#24304F" stroke-width="1.5"/>
-
-  <text class="mono k" x="32" y="40" fill="#7C9CFF">EXPERIÊNCIA</text>
-  <text class="sans n" x="30" y="94">4+ anos</text>
-  <text class="sans c" x="32" y="124">em desenvolvimento full-stack</text>
-
-  <text class="mono k" x="440" y="40" fill="#3DD6B0">AUTOMAÇÃO</text>
-  <text class="sans n" x="438" y="94">25+ processos</text>
-  <text class="sans c" x="440" y="124">manuais automatizados com APIs</text>
-
-  <text class="mono k" x="848" y="40" fill="#F2B45A">ESCALA</text>
-  <text class="sans n" x="846" y="94">6 mil+ usuários</text>
-  <text class="sans c" x="848" y="124">no CRM que ajudei a evoluir</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="Mais de 4 anos de experiência, mais de 25 processos automatizados, CRM com mais de 6 mil usuários">
+<style>
+:root{--bg1:#F4F7FD;--bg2:#E6ECF9;--card:#FFFFFF;--bd:#D3DCEE;--dot:#CBD5EA;--ink:#0F1A33;--mut:#46557A;--fnt:#6A7897;--wire:#B3C0DC;--box:#FFFFFF;--boxbd:#9FB0D3;--a:#2F55D4;--t:#0C8F72;--y:#A86400}
+@media (prefers-color-scheme:dark){:root{--bg1:#0B1222;--bg2:#111C36;--card:#0E1730;--bd:#24304F;--dot:#2A3657;--ink:#F4F6FB;--mut:#A9B4CC;--fnt:#7F8BA8;--wire:#3B4A75;--box:#131F3D;--boxbd:#4A5C92;--a:#7C9CFF;--t:#3DD6B0;--y:#F2B45A}}
+.sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace}
+.ink{fill:var(--ink)}.mut{fill:var(--mut)}.fnt{fill:var(--fnt)}.a{fill:var(--a)}.t{fill:var(--t)}.y{fill:var(--y)}
+.card{fill:var(--card);stroke:var(--bd);stroke-width:1.5}
+</style>
+<rect class="card" x="0.75" y="0.75" width="382.5" height="148.5" rx="16"/>
+<text class="mono a" x="32" y="40" font-size="13" letter-spacing="2.5">EXPERIÊNCIA</text>
+<text class="sans ink" x="30" y="94" font-size="42" font-weight="700" letter-spacing="-1">4+ anos</text>
+<text class="sans mut" x="32" y="124" font-size="17">em desenvolvimento full-stack</text>
+<rect class="card" x="408.75" y="0.75" width="382.5" height="148.5" rx="16"/>
+<text class="mono t" x="440" y="40" font-size="13" letter-spacing="2.5">AUTOMAÇÃO</text>
+<text class="sans ink" x="438" y="94" font-size="42" font-weight="700" letter-spacing="-1">25+ processos</text>
+<text class="sans mut" x="440" y="124" font-size="17">manuais automatizados com APIs</text>
+<rect class="card" x="816.75" y="0.75" width="382.5" height="148.5" rx="16"/>
+<text class="mono y" x="848" y="40" font-size="13" letter-spacing="2.5">ESCALA</text>
+<text class="sans ink" x="846" y="94" font-size="42" font-weight="700" letter-spacing="-1">6 mil+ usuários</text>
+<text class="sans mut" x="848" y="124" font-size="17">no CRM que ajudei a evoluir</text>
 </svg>
