@@ -1,68 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Talles Vinicius, desenvolvedor full-stack .NET e React">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0B1222"/>
-      <stop offset="1" stop-color="#111C36"/>
-    </linearGradient>
-    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.2" fill="#2A3657"/>
-    </pattern>
-    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0B1222" stop-opacity="1"/>
-      <stop offset="0.55" stop-color="#0B1222" stop-opacity="0.75"/>
-      <stop offset="1" stop-color="#0B1222" stop-opacity="0"/>
-    </linearGradient>
-    <style>
-      .sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
-      .mono{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace}
-      .wire{fill:none;stroke:#3B4A75;stroke-width:2}
-      .box{fill:#131F3D;stroke:#4A5C92;stroke-width:1.5}
-      .lbl{fill:#B9C4DE;font-size:14px}
-      .pulse{animation:move 5s linear infinite}
-      .pulse2{animation:move2 6s linear infinite}
-      @keyframes move{0%{offset-distance:0%;opacity:0}10%{opacity:1}90%{opacity:1}100%{offset-distance:100%;opacity:0}}
-      @keyframes move2{0%{offset-distance:0%;opacity:0}10%{opacity:1}90%{opacity:1}100%{offset-distance:100%;opacity:0}}
-      @media (prefers-reduced-motion:reduce){.pulse,.pulse2{animation:none;opacity:0}}
-    </style>
-  </defs>
-
-  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="340" rx="18" fill="url(#dots)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="18" fill="none" stroke="#24304F" stroke-width="1.5"/>
-  <rect width="760" height="340" rx="18" fill="url(#fade)"/>
-
-  <!-- diagrama: interface -> API -> modulos -> dados -->
-  <g>
-    <path class="wire" d="M770 92 H860"/>
-    <path class="wire" d="M1000 92 H1040 V170"/>
-    <path class="wire" d="M930 116 V170"/>
-    <path class="wire" d="M820 170 V150 H1040"/>
-    <path class="wire" d="M820 214 V262 H900"/>
-    <path class="wire" d="M930 214 V240"/>
-    <path class="wire" d="M1040 214 V262 H960"/>
-
-    <rect class="box" x="690" y="68" width="80" height="48" rx="8"/>
-    <text class="mono lbl" x="730" y="97" text-anchor="middle">React</text>
-
-    <rect class="box" x="860" y="68" width="140" height="48" rx="8" stroke="#7C9CFF"/>
-    <text class="mono lbl" x="930" y="97" text-anchor="middle" fill="#DCE4FA">ASP.NET Core</text>
-
-    <rect class="box" x="770" y="170" width="100" height="44" rx="8"/>
-    <text class="mono lbl" x="820" y="197" text-anchor="middle">domínio</text>
-    <rect class="box" x="880" y="170" width="100" height="44" rx="8"/>
-    <text class="mono lbl" x="930" y="197" text-anchor="middle">aplicação</text>
-    <rect class="box" x="990" y="170" width="100" height="44" rx="8"/>
-    <text class="mono lbl" x="1040" y="197" text-anchor="middle">infra</text>
-
-    <rect class="box" x="900" y="240" width="60" height="44" rx="22" stroke="#3DD6B0"/>
-    <text class="mono lbl" x="930" y="267" text-anchor="middle" fill="#BFF3E5">SQL</text>
-
-    <circle class="pulse" r="4.5" fill="#7C9CFF" style="offset-path:path('M770 92 H860')"/>
-    <circle class="pulse2" r="4.5" fill="#3DD6B0" style="offset-path:path('M930 116 V170')"/>
-  </g>
-
-  <text class="mono" x="64" y="104" fill="#7C9CFF" font-size="16" letter-spacing="3">FULL-STACK · .NET + REACT</text>
-  <text class="sans" x="62" y="186" fill="#F4F6FB" font-size="76" font-weight="700" letter-spacing="-1.5">Talles Vinicius</text>
-  <text class="sans" x="64" y="236" fill="#A9B4CC" font-size="23">Sistemas corporativos, APIs e integrações.</text>
-  <text class="sans" x="64" y="268" fill="#7F8BA8" font-size="19">Goiânia, Brasil</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Talles Vinicius, desenvolvedor full-stack .NET e React, Goiânia, Brasil">
+<style>
+:root{--bg1:#F4F7FD;--bg2:#E6ECF9;--card:#FFFFFF;--bd:#D3DCEE;--dot:#CBD5EA;--ink:#0F1A33;--mut:#46557A;--fnt:#6A7897;--wire:#B3C0DC;--box:#FFFFFF;--boxbd:#9FB0D3;--a:#2F55D4;--t:#0C8F72;--y:#A86400}
+@media (prefers-color-scheme:dark){:root{--bg1:#0B1222;--bg2:#111C36;--card:#0E1730;--bd:#24304F;--dot:#2A3657;--ink:#F4F6FB;--mut:#A9B4CC;--fnt:#7F8BA8;--wire:#3B4A75;--box:#131F3D;--boxbd:#4A5C92;--a:#7C9CFF;--t:#3DD6B0;--y:#F2B45A}}
+.sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace}
+.ink{fill:var(--ink)}.mut{fill:var(--mut)}.fnt{fill:var(--fnt)}.a{fill:var(--a)}.t{fill:var(--t)}.y{fill:var(--y)}
+.card{fill:var(--card);stroke:var(--bd);stroke-width:1.5}
+.wire{fill:none;stroke:var(--wire);stroke-width:2}.box{fill:var(--box);stroke:var(--boxbd);stroke-width:1.5}.lbl{fill:var(--mut);font-size:14px}
+.s1{stop-color:var(--bg1)}.s2{stop-color:var(--bg2)}.d{fill:var(--dot)}
+.p1{animation:mv 5s linear infinite}.p2{animation:mv 6s linear infinite}
+@keyframes mv{0%{offset-distance:0%;opacity:0}10%{opacity:1}90%{opacity:1}100%{offset-distance:100%;opacity:0}}
+@media (prefers-reduced-motion:reduce){.p1,.p2{animation:none;opacity:0}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" class="s1"/><stop offset="1" class="s2"/></linearGradient>
+<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" class="d"/></pattern>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" class="s1"/><stop offset="0.55" class="s1" stop-opacity="0.75"/><stop offset="1" class="s1" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="340" rx="18" fill="url(#dots)"/>
+<rect width="760" height="340" rx="18" fill="url(#fade)"/>
+<rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="18" fill="none" stroke="var(--bd)" stroke-width="1.5"/>
+<path class="wire" d="M770 92H860M1000 92H1040V170M930 116V170M820 170V150H1040M820 214V262H900M930 214V240M1040 214V262H960"/>
+<rect class="box" x="690" y="68" width="80" height="48" rx="8"/><text class="mono lbl" x="730" y="97" text-anchor="middle">React</text>
+<rect class="box" x="860" y="68" width="140" height="48" rx="8" style="stroke:var(--a)"/><text class="mono lbl" x="930" y="97" text-anchor="middle" style="fill:var(--ink)">ASP.NET Core</text>
+<rect class="box" x="770" y="170" width="100" height="44" rx="8"/><text class="mono lbl" x="820" y="197" text-anchor="middle">domínio</text>
+<rect class="box" x="880" y="170" width="100" height="44" rx="8"/><text class="mono lbl" x="930" y="197" text-anchor="middle">aplicação</text>
+<rect class="box" x="990" y="170" width="100" height="44" rx="8"/><text class="mono lbl" x="1040" y="197" text-anchor="middle">infra</text>
+<rect class="box" x="900" y="240" width="60" height="44" rx="22" style="stroke:var(--t)"/><text class="mono lbl" x="930" y="267" text-anchor="middle" style="fill:var(--ink)">SQL</text>
+<circle class="p1 a" r="4.5" style="offset-path:path('M770 92 H860')"/>
+<circle class="p2 t" r="4.5" style="offset-path:path('M930 116 V170')"/>
+<text class="mono a" x="64" y="104" font-size="16" letter-spacing="3">FULL-STACK · .NET + REACT</text>
+<text class="sans ink" x="62" y="186" font-size="76" font-weight="700" letter-spacing="-1.5">Talles Vinicius</text>
+<text class="sans mut" x="64" y="236" font-size="23">Sistemas corporativos, APIs e integrações.</text>
+<text class="sans fnt" x="64" y="268" font-size="19">Goiânia, Brasil</text>
 </svg>
