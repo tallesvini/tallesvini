@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 48" width="250" height="48" role="img" aria-label="tallesvinicius.com.br">
+<style>:root{--bg:#FFFFFF;--bd:#C5D0E6;--ink:#0F1A33;--a:#2F55D4;--on:#FFFFFF}@media (prefers-color-scheme:dark){:root{--bg:#0E1730;--bd:#2C3A5E;--ink:#F4F6FB;--a:#7C9CFF;--on:#0B1222}}text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;font-size:17px;font-weight:600}</style>
+<rect x="0.75" y="0.75" width="248.5" height="46.5" rx="23.25" fill="var(--bg)" stroke="var(--bd)" stroke-width="1.5"/>
+<circle cx="26" cy="24" r="5" fill="var(--a)"/><text x="42" y="30" fill="var(--ink)">tallesvinicius.com.br</text>
+</svg>
