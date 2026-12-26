@@ -3,11 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tallesvinicius/"><b>LinkedIn</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://tallesvinicius.com.br"><b>tallesvinicius.com.br</b></a>
-  &nbsp;·&nbsp;
-  <a href="mailto:tallesvinicius.contato@gmail.com"><b>tallesvinicius.contato@gmail.com</b></a>
+  <a href="https://www.linkedin.com/in/tallesvinicius/"><img alt="LinkedIn" height="34" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  &nbsp;
+  <a href="mailto:tallesvinicius.contato@gmail.com"><img alt="Gmail" height="34" src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  &nbsp;
+  <a href="https://github.com/tallesvini?tab=repositories"><img alt="GitHub" height="34" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  &nbsp;
+  <a href="https://tallesvinicius.com.br"><img alt="Portfólio" height="34" src="https://img.shields.io/badge/Portf%C3%B3lio-tallesvinicius.com.br-2F55D4?style=for-the-badge"/></a>
 </p>
 
 Construo e mantenho sistemas corporativos: APIs, integrações entre sistemas e automação de processos que antes eram manuais. Atuo de ponta a ponta, do modelo de dados à interface.
