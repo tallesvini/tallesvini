@@ -3,9 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tallesvinicius/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-tallesvinicius-0B1222?style=flat-square&logo=linkedin&logoColor=7C9CFF&labelColor=0B1222"/></a>
-  <a href="https://tallesvinicius.com.br"><img alt="Site" src="https://img.shields.io/badge/site-tallesvinicius.com.br-0B1222?style=flat-square&labelColor=0B1222&color=111C36"/></a>
-  <a href="mailto:tallesvinicius.contato@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/e--mail-tallesvinicius.contato%40gmail.com-0B1222?style=flat-square&labelColor=0B1222&color=111C36"/></a>
+  <a href="https://www.linkedin.com/in/tallesvinicius/"><b>LinkedIn</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://tallesvinicius.com.br"><b>tallesvinicius.com.br</b></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:tallesvinicius.contato@gmail.com"><b>tallesvinicius.contato@gmail.com</b></a>
 </p>
 
 Construo e mantenho sistemas corporativos: APIs, integrações entre sistemas e automação de processos que antes eram manuais. Atuo de ponta a ponta, do modelo de dados à interface.
@@ -28,10 +30,22 @@ Hoje sou referência técnica de uma squad de três desenvolvedores na **Buriti 
 
 ## Trajetória
 
+<p align="center">
+  <img src="assets/trajetoria.svg" width="100%" alt="2021: primeiros projetos em HTML, CSS e JavaScript. 2022: Tahto (Grupo Oi), estágio e depois Jr. Full-Stack. 2024: Buriti Empreendimentos, Full-Stack .NET Pleno. 2026: MBA em Engenharia de Software na USP."/>
+</p>
+
+<details>
+<summary>Ver em detalhes</summary>
+<br>
+
 | Período | Onde | O que fiz |
 |---|---|---|
 | **2024 – hoje** | **Buriti Empreendimentos**<br>Desenvolvedor Full-Stack .NET Pleno | Referência técnica da squad. Mais de 25 processos manuais automatizados com APIs e integrações em .NET. Decisões de arquitetura com DDD e Clean Architecture. Sustentação de sistemas críticos, com análise de causa raiz. |
 | **2022 – 2024** | **Tahto (Grupo Oi)**<br>Estagiário e Desenvolvedor Jr. Full-Stack | Reescrita de aplicações legadas de .NET Framework para .NET 6+. Evolução do CRM interno usado por mais de 6 mil operadores. |
+
+Formação: Ciência da Computação (Estácio, 2021 a 2025) e MBA em Engenharia de Software (USP, em andamento).
+
+</details>
 
 ## Projetos
 
@@ -78,15 +92,10 @@ Hoje sou referência técnica de uma squad de três desenvolvedores na **Buriti 
 
 ## Stack
 
-| Área | Tecnologias |
-|---|---|
-| **Back-end** | C# · .NET · ASP.NET Core · Entity Framework Core · SignalR |
-| **Front-end** | React · TypeScript · Vue.js |
-| **Dados** | SQL Server · PostgreSQL · Oracle · MongoDB · Redis |
-| **Integração** | REST · GraphQL · RabbitMQ · WebSockets · Webhooks |
-| **Entrega** | Docker · Git · CI/CD · Azure |
-| **Práticas** | DDD · Clean Architecture · CQRS · TDD |
+<p align="center">
+  <img src="assets/stack.svg" width="100%" alt="Back-end: C#, .NET, ASP.NET Core, EF Core, SignalR. Front-end: React, TypeScript, Vue.js. Dados: SQL Server, PostgreSQL, Oracle, MongoDB, Redis. Integração: REST, GraphQL, RabbitMQ, WebSockets, Webhooks. Entrega: Docker, Git, CI/CD, Azure. Práticas: DDD, Clean Architecture, CQRS, TDD."/>
+</p>
 
 <p align="center">
-  <sub>Formação: Ciência da Computação (Estácio, 2021 a 2025) · MBA em Engenharia de Software (USP, em andamento)</sub>
+  <a href="https://www.linkedin.com/in/tallesvinicius/"><img src="assets/rodape.svg" width="100%" alt="Vamos conversar? linkedin.com/in/tallesvinicius"/></a>
 </p>
