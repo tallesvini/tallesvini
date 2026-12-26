@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 96" width="1200" height="96" role="img" aria-label="Contato: linkedin.com/in/tallesvinicius">
+<style>
+:root{--bg1:#F4F7FD;--bg2:#E6ECF9;--card:#FFFFFF;--bd:#D3DCEE;--dot:#CBD5EA;--ink:#0F1A33;--mut:#46557A;--fnt:#6A7897;--wire:#B3C0DC;--box:#FFFFFF;--boxbd:#9FB0D3;--a:#2F55D4;--t:#0C8F72;--y:#A86400}
+@media (prefers-color-scheme:dark){:root{--bg1:#0B1222;--bg2:#111C36;--card:#0E1730;--bd:#24304F;--dot:#2A3657;--ink:#F4F6FB;--mut:#A9B4CC;--fnt:#7F8BA8;--wire:#3B4A75;--box:#131F3D;--boxbd:#4A5C92;--a:#7C9CFF;--t:#3DD6B0;--y:#F2B45A}}
+.sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace}
+.ink{fill:var(--ink)}.mut{fill:var(--mut)}.fnt{fill:var(--fnt)}.a{fill:var(--a)}.t{fill:var(--t)}.y{fill:var(--y)}
+.card{fill:var(--card);stroke:var(--bd);stroke-width:1.5}
+.s1{stop-color:var(--bg1)}.s2{stop-color:var(--bg2)}
+</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" class="s1"/><stop offset="1" class="s2"/></linearGradient></defs>
+<rect x="0.75" y="0.75" width="1198.5" height="94.5" rx="18" fill="url(#bg)" stroke="var(--bd)" stroke-width="1.5"/>
+<circle cx="52" cy="48" r="7" class="a"/><path d="M59 48H94" style="stroke:var(--wire);stroke-width:2"/><circle cx="101" cy="48" r="7" class="t"/>
+<text class="sans ink" x="128" y="44" font-size="21" font-weight="700">Vamos conversar?</text>
+<text class="sans mut" x="128" y="68" font-size="15">Arquitetura, .NET, React e integrações.</text>
+<text class="mono a" x="1160" y="54" font-size="16" text-anchor="end">linkedin.com/in/tallesvinicius</text>
+</svg>
