@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Trajetória: 2021 primeiros projetos, 2022 Tahto, 2024 Buriti Empreendimentos, 2026 MBA na USP">
+<style>
+:root{--bg1:#F4F7FD;--bg2:#E6ECF9;--card:#FFFFFF;--bd:#D3DCEE;--dot:#CBD5EA;--ink:#0F1A33;--mut:#46557A;--fnt:#6A7897;--wire:#B3C0DC;--box:#FFFFFF;--boxbd:#9FB0D3;--a:#2F55D4;--t:#0C8F72;--y:#A86400}
+@media (prefers-color-scheme:dark){:root{--bg1:#0B1222;--bg2:#111C36;--card:#0E1730;--bd:#24304F;--dot:#2A3657;--ink:#F4F6FB;--mut:#A9B4CC;--fnt:#7F8BA8;--wire:#3B4A75;--box:#131F3D;--boxbd:#4A5C92;--a:#7C9CFF;--t:#3DD6B0;--y:#F2B45A}}
+.sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,monospace}
+.ink{fill:var(--ink)}.mut{fill:var(--mut)}.fnt{fill:var(--fnt)}.a{fill:var(--a)}.t{fill:var(--t)}.y{fill:var(--y)}
+.card{fill:var(--card);stroke:var(--bd);stroke-width:1.5}
+</style>
+<rect class="card" x="0.75" y="0.75" width="1198.5" height="238.5" rx="18"/>
+<path d="M60 78H1140" style="stroke:var(--wire);stroke-width:2;fill:none"/>
+<circle cx="68" cy="78" r="8" class="fnt"/><circle cx="68" cy="78" r="3.5" style="fill:var(--card)"/>
+<text class="mono fnt" x="60" y="50" font-size="17" font-weight="600" letter-spacing="2">2021</text>
+<text class="sans ink" x="60" y="128" font-size="21" font-weight="700">Primeiros projetos</text>
+<text class="sans mut" x="60" y="160" font-size="16">HTML, CSS e JavaScript.</text>
+<text class="sans mut" x="60" y="186" font-size="16">Início da graduação.</text>
+<circle cx="348" cy="78" r="8" class="t"/><circle cx="348" cy="78" r="3.5" style="fill:var(--card)"/>
+<text class="mono t" x="340" y="50" font-size="17" font-weight="600" letter-spacing="2">2022</text>
+<text class="sans ink" x="340" y="128" font-size="21" font-weight="700">Tahto · Grupo Oi</text>
+<text class="sans mut" x="340" y="160" font-size="16">Estágio e depois Jr. Full-Stack.</text>
+<text class="sans mut" x="340" y="186" font-size="16">CRM para 6 mil+ operadores.</text>
+<circle cx="628" cy="78" r="8" class="a"/><circle cx="628" cy="78" r="3.5" style="fill:var(--card)"/>
+<text class="mono a" x="620" y="50" font-size="17" font-weight="600" letter-spacing="2">2024</text>
+<text class="sans ink" x="620" y="128" font-size="21" font-weight="700">Buriti Empreendimentos</text>
+<text class="sans mut" x="620" y="160" font-size="16">Full-Stack .NET Pleno.</text>
+<text class="sans mut" x="620" y="186" font-size="16">Referência técnica da squad.</text>
+<circle cx="908" cy="78" r="8" class="y"/><circle cx="908" cy="78" r="3.5" style="fill:var(--card)"/>
+<text class="mono y" x="900" y="50" font-size="17" font-weight="600" letter-spacing="2">2026</text>
+<text class="sans ink" x="900" y="128" font-size="21" font-weight="700">MBA · USP</text>
+<text class="sans mut" x="900" y="160" font-size="16">Engenharia de Software.</text>
+<text class="sans mut" x="900" y="186" font-size="16">Conclusão prevista para 2028.</text>
+</svg>
